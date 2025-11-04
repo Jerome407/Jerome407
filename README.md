@@ -36,3 +36,10 @@ I love experimenting with new tools and improving my coding skills through pract
 ---
 
 ⭐ *“Keep learning, keep building, and never stop improving.”*
+
+## Fun Fact
+I can play billiard with no eyes or one hand 😄
+
+<p style="text-align: center;">Thanks for stopping by!</p>
+
+
